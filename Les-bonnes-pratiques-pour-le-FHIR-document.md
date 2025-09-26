@@ -7,10 +7,10 @@ Deux propositions ont émergées : l'utilisation de Fr<RessourceFHIR>Document et
 - [1] Aujourd'hui, pour éviter toute ambiguïté avec FHIR FrCore, on évite d'utiliser le terme "core" dans les profils FHIR. On peut utiliser core pour les Modèles Logiques métier et cda.
 - [2] Lorsqu'on aura bien avancé dans l'IG, on fera des GT FrCore pour pousser les ressources (discussions ressource par ressource) dans l'IG FrCore.
 
-Décision : Fr<RessourceFHIR>
+Décision : Fr<< RessourceFHIR >>
 On utilise pas le suffixe "Document", en se disant que les mêmes ressources sont utilisables également pour les API REST.
 
-Dans le cas où il s'agit d'un profilage générique de la ressource de base, on prend le nommage FrMedicationAdministration (Fr<NomRessource>).
+Dans le cas où il s'agit d'un profilage générique de la ressource de base, on prend le nommage FrMedicationAdministration (Fr<< NomRessource >>).
 Dans le cas où une ressource FHIR est profilée plusieurs fois, cette règle n'est plus possible, on suffixe par le cas d'usage, exemple : FrObservationHabitusModeDeVie
 
 
