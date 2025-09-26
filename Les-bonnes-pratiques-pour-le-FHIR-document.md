@@ -2,12 +2,12 @@
 
 https://interop.esante.gouv.fr/ig/documentation/bonnes_pratiques_modeler.html
 
-Deux propositions ont émergées : l'utilisation de FrMedicationAdmistrationDocument et FrMedicationAdministration (en se disant donc que c'est générique et pas propre au document)
+Deux propositions ont émergées : l'utilisation de Fr<<RessourceFHIR>>Document et Fr<<RessourceFHIR>> (en se disant donc que c'est générique et pas propre au document)
 
 - [1] Aujourd'hui, pour éviter toute ambiguïté avec FHIR FrCore, on évite d'utiliser le terme "core" dans les profils FHIR. On peut utiliser core pour les Modèles Logiques métier et cda.
 - [2] Lorsqu'on aura bien avancé dans l'IG, on fera des GT FrCore pour pousser les ressources (discussions ressource par ressource) dans l'IG FrCore.
 
-Décision : "FrMedicationAdministration"
+Décision : Fr<<RessourceFHIR>>
 On utilise pas le suffixe "Document", en se disant que les mêmes ressources sont utilisables également pour les API REST.
 
 Dans le cas où il s'agit d'un profilage générique de la ressource de base, on prend le nommage FrMedicationAdministration (Fr<<NomRessource>>).
