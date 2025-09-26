@@ -1,0 +1,33 @@
+# Bonnes pratiques de nommage
+
+https://interop.esante.gouv.fr/ig/documentation/bonnes_pratiques_modeler.html
+
+Proposition :
+- FrMedicationAdmistrationDocument
+- FrMedicationAdministration (en se disant donc que c'est générique et pas propre au document)
+
+1/ Aujourd'hui, pour éviter toute ambiguïté avec FrCore, on évite d'utiliser le terme "core" dans les profils
+2/ Lorsqu'on aura bien avancé dans l'IG, on fera des GT FrCore pour pousser les ressources (discussions ressource par ressource) dans l'IG FrCore.
+
+Décision : "FrMedicationAdministration"
+On utilise pas le suffixe "Document", en se disant que les mêmes ressources sont utilisables également pour les API REST.
+
+Dans le cas où il s'agit d'un profilage générique de la ressource de base, on prend le nommage FrMedicationAdministration (Fr<<NomRessource>>).
+Dans le cas où une ressource FHIR est profilée plusieurs fois, cette règle n'est plus possible, on suffixe par le cas d'usage, exemple : FrObservationHabitusModeDeVie
+
+
+## Choix de la langue 
+
+
+- Dans FrCore, tout est en anglais
+- En CDA FR, tout est en français
+
+**Décision** écrire les titres des profils en Anglais (ex : FrObservationSocialHistory) 
+
+- [ ] TODO Nicolas : informer les travaux CDA --> FHIR et informer qu'on est en train de travailler sur les profils
+
+# Héritage des profils
+
+- L'entête se base sur FrCore
+
+- Le corps : problèmes avec héritage Europe à ré-étudier
