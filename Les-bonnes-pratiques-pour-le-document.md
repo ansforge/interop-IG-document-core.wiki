@@ -6,8 +6,8 @@ Proposition :
 - FrMedicationAdmistrationDocument
 - FrMedicationAdministration (en se disant donc que c'est générique et pas propre au document)
 
-1/ Aujourd'hui, pour éviter toute ambiguïté avec FrCore, on évite d'utiliser le terme "core" dans les profils
-2/ Lorsqu'on aura bien avancé dans l'IG, on fera des GT FrCore pour pousser les ressources (discussions ressource par ressource) dans l'IG FrCore.
+- [1] Aujourd'hui, pour éviter toute ambiguïté avec FrCore, on évite d'utiliser le terme "core" dans les profils
+- [2] Lorsqu'on aura bien avancé dans l'IG, on fera des GT FrCore pour pousser les ressources (discussions ressource par ressource) dans l'IG FrCore.
 
 Décision : "FrMedicationAdministration"
 On utilise pas le suffixe "Document", en se disant que les mêmes ressources sont utilisables également pour les API REST.
