@@ -28,4 +28,4 @@ Dans le cas où une ressource FHIR est profilée plusieurs fois, cette règle n'
 
 - L'entête se base sur les profils FrCore
 
-- Le profils du corps ont un problème -  ils ne permettent pas l'héritage d'Europe si on s'appuie sur les profils Fr (problèmes d'incompatibilité des références)
+- Le profils du corps ont un problème - ils ne permettent pas l'héritage d'Europe si on s'appuie sur les profils Fr (problèmes d'incompatibilité des références)
