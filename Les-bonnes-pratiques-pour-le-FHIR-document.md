@@ -30,4 +30,4 @@ Dans le cas où une ressource FHIR est profilée plusieurs fois, cette règle n'
 
 - Le profils du corps ont un problème - ils ne permettent pas l'héritage d'Europe si on s'appuie sur les profils Fr (problèmes d'incompatibilité des références)
 
-- Cas du Device : utiliser la ressource Device de FHIR et pas celle de l'Annuaire Santé, car celle de l'AS est spécifique équipement matériel lourd.
+- Cas du Device : utiliser la ressource Device de FHIR et pas celle de l'Annuaire Santé, car celle de l'AS est spécifique équipement matériel lourd. 
