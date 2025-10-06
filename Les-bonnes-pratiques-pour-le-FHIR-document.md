@@ -34,3 +34,13 @@ Dans le cas où une ressource FHIR est profilée plusieurs fois, cette règle n'
 
 
 - On utilisera le channel "discussions" pour indiquer nos conclusions sur des modélisations et capitaliser sur nos discussions
+
+
+# Bonnes pratiques de gestion des extensions
+
+Les extensions sont à éviter au maximum.
+
+Si une extension est nécessaire, il faut vérifier : 
+- Qu'il n'existe pas d'extension internationale qui réponde au besoin
+- Qu'il n'y ait pas un attribut en R5 qui réponde au besoin (le cas échéant, regarder dans le lab report comment ils ont fait pour utiliser le mécanisme de réplication de nouveaux attributs R5 dans le fichier alias)
+- Si c'est une extension de type référence : vérifier que la référence n'existe pas dans l'autre sens (par exemple Observation vers Patient plutôt que Patient vers Observation)
