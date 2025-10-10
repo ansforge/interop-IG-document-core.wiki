@@ -17,18 +17,17 @@ Dans le cas où une ressource FHIR est profilée plusieurs fois, cette règle n'
 
 ## Nommage des ressources métier (à valider)
 
-Name : FR-[nom]
-Id : fr-core-[nom]
-Title : "Modèle métier - [nom]"
+* Name : FR-[nom]
+* Id : fr-core-[nom]
+* Title : "Modèle métier - [nom]"
 
 Risque de collision ?
 
 ## Nommage des ressources CDA (à valider)
 
-Name : FR-[nom]
-Id : fr-core-[nom]
-Title : "CDA - [nom]"
-
+* Name : FR-[nom]
+* Id : fr-core-[nom]
+* Title : "CDA - [nom]"
 
 ## Choix de la langue 
 
