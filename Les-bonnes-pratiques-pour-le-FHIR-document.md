@@ -20,6 +20,7 @@ Dans le cas où une ressource FHIR est profilée plusieurs fois, cette règle n'
 * Name : FR-[nom]
 * Id : fr-core-[nom]
 * Title : "Modèle métier - [nom]"
+* Description obligatoire
 
 Risque de collision ?
 
@@ -28,6 +29,7 @@ Risque de collision ?
 * Name : FR-[nom]
 * Id : fr-core-[nom]
 * Title : "CDA - [nom]"
+* Description obligatoire
 
 ## Choix de la langue 
 
