@@ -1,5 +1,7 @@
 # Bonnes pratiques de nommage
 
+## Nommage des ressources FHIR
+
 https://interop.esante.gouv.fr/ig/documentation/bonnes_pratiques_modeler.html
 
 Deux propositions ont émergées : l'utilisation de Fr<RessourceFHIR>Document et Fr<< RessourceFHIR >> (en se disant donc que c'est générique et pas propre au document)
@@ -8,10 +10,24 @@ Deux propositions ont émergées : l'utilisation de Fr<RessourceFHIR>Document et
 - [2] Lorsqu'on aura bien avancé dans l'IG, on fera des GT FrCore pour pousser les ressources (discussions ressource par ressource) dans l'IG FrCore.
 
 Décision : Fr<< RessourceFHIR >>
-On utilise pas le suffixe "Document", en se disant que les mêmes ressources sont utilisables également pour les API REST.
+Ne pas utiliser de suffixe "Document", en se disant que les mêmes ressources sont utilisables également pour les API REST.
 
 Dans le cas où il s'agit d'un profilage générique de la ressource de base, on prend le nommage FrMedicationAdministration (Fr<< NomRessource >>).
 Dans le cas où une ressource FHIR est profilée plusieurs fois, cette règle n'est plus possible, on suffixe par le cas d'usage, exemple : FrObservationHabitusModeDeVie
+
+## Nommage des ressources métier (à valider)
+
+Name : FR-[nom]
+Id : fr-core-[nom]
+Title : "Modèle métier - [nom]"
+
+Risque de collision ?
+
+## Nommage des ressources CDA (à valider)
+
+Name : FR-[nom]
+Id : fr-core-[nom]
+Title : "CDA - [nom]"
 
 
 ## Choix de la langue 
