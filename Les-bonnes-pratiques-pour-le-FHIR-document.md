@@ -17,26 +17,29 @@ Dans le cas où une ressource FHIR est profilée plusieurs fois, cette règle n'
 
 A noter que les profils ne seront pas utilisables tel quel dans les APIs et nécessiteront une repasse car un certain nombre de contraintes n'ont pas de sens au niveau global (cardinalités obligatoires, MS)
 
-* Name : FR-[nomRessourceFHIR]-[nomUseCase]
-* Id : fr-[nom]
-* Title : "FHIR - [nom]"
+* Name : FR[nomRessourceFHIR]Document (en anglais)
+* Nom du fichier : FR[nom]Document similaire au Name de la ressource
+* Id : fr-[nom]-document
+* Title : "FHIR - [nom]" (comme le name avec des espaces et la première lettre en majuscule, préfixé par "FHIR - ")
 * Description obligatoire
 
 
 ## Nommage des ressources métier (à valider)
 
-* Name : FR-[nom]
-* Id : fr-core-[nom]
-* Title : "Modèle métier - [nom]"
+* Name : FRLOGMetier[nom] en Français (ex : FRLOGPatientUsager) 
+* Nom du fichier : [nom] similaire au Name de la ressource (ex : FRLOGPatientUsager.fsh)
+* Id : fr-log-[nom] (ex : fr-log-patient-usager)
+* Title : "Modèle métier - [nom]" (ex. CDA - Patient Usager)
 * Description obligatoire
 
 Risque de collision au niveau des name et des id ?
 
 ## Nommage des ressources CDA (à valider)
 
-* Name : FR-[nom]
-* Id : fr-core-[nom]
-* Title : "CDA - [nom]"
+* Name : FRCDA[nom] (entête en anglais, et corps en français)
+* Nom du fichier : FRCDA[nom] similaire au Name de la ressource 
+* Id : fr-cda-[nom] 
+* Title : "CDA - [nom]" 
 * Description obligatoire
 
 
@@ -45,7 +48,7 @@ Le choix du préfixe "core" est fait ici car l'ANS est responsable CDA en France
 
 ## Choix de la langue 
 
-- Dans FrCore, tout est en anglais (avec optionnellement une traduction française dans les descriptions
+- Dans FRCore, tout est en anglais (avec optionnellement une traduction française dans les descriptions
 - En CDA FR, tout est en français
 
 **Décision** écrire les titres des profils en Anglais (ex : FrObservationSocialHistory) 
