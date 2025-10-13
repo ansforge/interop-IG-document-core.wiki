@@ -15,6 +15,14 @@ Ne pas utiliser de suffixe "Document", en se disant que les mêmes ressources so
 Dans le cas où il s'agit d'un profilage générique de la ressource de base, on prend le nommage FrMedicationAdministration (Fr<< NomRessource >>).
 Dans le cas où une ressource FHIR est profilée plusieurs fois, cette règle n'est plus possible, on suffixe par le cas d'usage, exemple : FrObservationHabitusModeDeVie
 
+A noter que les profils ne seront pas utilisables tel quel dans les APIs et nécessiteront une repasse car un certain nombre de contraintes n'ont pas de sens au niveau global (cardinalités obligatoires, MS)
+
+* Name : FR-[nomRessourceFHIR]-[nomUseCase]
+* Id : fr-[nom]
+* Title : "FHIR - [nom]"
+* Description obligatoire
+
+
 ## Nommage des ressources métier (à valider)
 
 * Name : FR-[nom]
@@ -22,7 +30,7 @@ Dans le cas où une ressource FHIR est profilée plusieurs fois, cette règle n'
 * Title : "Modèle métier - [nom]"
 * Description obligatoire
 
-Risque de collision ?
+Risque de collision au niveau des name et des id ?
 
 ## Nommage des ressources CDA (à valider)
 
@@ -31,24 +39,24 @@ Risque de collision ?
 * Title : "CDA - [nom]"
 * Description obligatoire
 
+
+Le choix du préfixe "core" est fait ici car l'ANS est responsable CDA en France.
+
+
 ## Choix de la langue 
 
-
-- Dans FrCore, tout est en anglais
+- Dans FrCore, tout est en anglais (avec optionnellement une traduction française dans les descriptions
 - En CDA FR, tout est en français
 
 **Décision** écrire les titres des profils en Anglais (ex : FrObservationSocialHistory) 
 
-- [ ] TODO Nicolas : informer les travaux CDA --> FHIR et informer qu'on est en train de travailler sur les profils
+# Remarques en vrac - héritage, références et autre
 
-# Héritage des profils
-
-- L'entête se base sur les profils FrCore
+- L'entête se base sur les profils FrCore. 
 
 - Le profils du corps ont un problème - ils ne permettent pas l'héritage d'Europe si on s'appuie sur les profils Fr (problèmes d'incompatibilité des références)
 
 - Cas du Device : utiliser la ressource Device de FHIR et pas celle de l'Annuaire Santé, car celle de l'AS est spécifique équipement matériel lourd. 
-
 
 - On utilisera le channel "discussions" pour indiquer nos conclusions sur des modélisations et capitaliser sur nos discussions
 
@@ -61,3 +69,5 @@ Si une extension est nécessaire, il faut vérifier :
 - Qu'il n'existe pas d'extension internationale qui réponde au besoin
 - Qu'il n'y ait pas un attribut en R5 qui réponde au besoin (le cas échéant, regarder dans le lab report comment ils ont fait pour utiliser le mécanisme de réplication de nouveaux attributs R5 dans le fichier alias)
 - Si c'est une extension de type référence : vérifier que la référence n'existe pas dans l'autre sens (par exemple Observation vers Patient plutôt que Patient vers Observation)
+
+Il sera obligatoire de justifier la création de l'extension, idéalement dans la description de l'extension pour tracer l'étude qui a été faite pour justifier la création de l'extension.
