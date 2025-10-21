@@ -2,15 +2,17 @@
 
 ## Nommage des ressources FHIR
 
+### Règle de nommage des ressources de l'entête
 
-| Règle de nommage des ressources | Nom fichier (anglais) | Nom profil (anglais) | Id (anglais) | Titre (français) | Description (français) |
+| Règle de nommage | Nom fichier (anglais) | Nom profil (anglais) | Id (anglais) | Titre (français) | Description (français) |
 |--------------------------------|-------------|------------|-----|-------|-------------|
 | **Entête** | FR+Nom ressource FHIR+Document | FR+Nom ressource FHIR+Document | fr-[nom]-document | FR [Nom] Document | Ce profil permet + [...] |
 | Exemple Entête | FRBundleDocument | FRBundleDocument | fr-bundle-document | FR Bundle Document | Ce profil permet d'assembler les éléments de l'en-tête et du corps d'un document. |
 | Exemple Patient | FRPatientDocument | FRPatientDocument | fr-patient-document | FR Patient Document | Ce profil représente le patient concerné par le document |
 
+### Règle de nommage des ressources du corps
 
-| Règle de nommage des ressources | Nom fichier (anglais) | Nom profil (anglais) | Id (anglais) | Titre (français) | Description (français) |
+| Règle de nommage | Nom fichier (anglais) | Nom profil (anglais) | Id (anglais) | Titre (français) | Description (français) |
 |--------------------------------|-------------|------------|-----|-------|-------------|
 | **Corps** | FR + Nom ressource FHIR | FR + Nom ressource FHIR | fr-[nom] | Nom ressource FHIR + [Nom Profil] | Nom profil + [...] |
 | Exemple | FRMedicationAdministrationDocument | FRMedicationAdministrationDocument | fr-medication-administration-document | MedicationAdministration - FR Medication administartion | FRMedicationAdministrationDocument + [Description] |
