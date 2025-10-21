@@ -2,6 +2,19 @@
 
 ## Nommage des ressources FHIR
 
+
+| Règle de nommage des ressources | Nom fichier (anglais) | Nom profil (anglais) | Id (anglais) | Titre (français) | Description (français) |
+|--------------------------------|-------------|------------|-----|-------|-------------|
+| **Entête** | FR+Nom ressource FHIR+Document | FR+Nom ressource FHIR+Document | fr-[nom]-document | FR [Nom] Document | Ce profil permet + [...] |
+| Entête | FRBundleDocument | FRBundleDocument | fr-bundle-document | FR Bundle Document | Ce profil permet d'assembler les éléments de l'en-tête et du corps d'un document. |
+| Exemple Patient | FRPatientDocument | FRPatientDocument | fr-patient-document | FR Patient Document | Ce profil représente le patient concerné par le document |
+| | | | | | **Question:** Pour la partie en-tête du modèle FHIR, faut-il maintenir 'Document' dans les noms ou le supprimer ? |
+| **Corps** | FR + Nom ressource FHIR | FR + Nom ressource FHIR | fr-[nom] | Nom ressource FHIR + [Nom Profil] | Nom profil + [...] |
+| Exemple | FRMedicationAdministration | FRMedicationAdministration | fr-medication-administration | MedicationAdministration - FR Medication administartion | FRMedicationAdministrationDocument + [Description] |
+| Exemple : Observation | FRObservation[contexte en anglais] | FRObservation[contexte en anglais] | fr-observation-[contexte] | Observation - FR Observation [contexte] | FR Observation [contexte] + [Description] |
+
+
+
 https://interop.esante.gouv.fr/ig/documentation/bonnes_pratiques_modeler.html
 
 Deux propositions ont émergées : l'utilisation de Fr<RessourceFHIR>Document et Fr<< RessourceFHIR >> (en se disant donc que c'est générique et pas propre au document)
@@ -26,6 +39,14 @@ A noter que les profils ne seront pas utilisables tel quel dans les APIs et néc
 
 ## Nommage des ressources métier (à valider)
 
+
+| Règle de nommage des ressources | Nom fichier (français) | Nom profil (français) | Id (français) | Titre (français) | Description (français) |
+|--------------------------------|-------------|------------|-----|-------|-------------|
+| **Entête** | FR+LM+[Nom] | FR+LM+[Nom] | fr-lm-+[nom] | Modèle logique - + [Nom profil] | Description dans la stucturation minimal |
+| Exemple Patient | FRLMPatientUsager | FRLMPatientUsager | fr-lm-patient-usager | Modèle logique - FR LM Patient Usager | Patient/Usager concerné par le document. |
+| **Corps** | FR+LM+[Nom] | FR+LM+[Nom] | fr-lm-+[nom] | Modèle métier - + [Nom profil] | Section + [Nom] |
+| Exemple | FRLMActeImagerie | FRLMActeImagerie | fr-lm-acte-imagerie | Modèle métier - FR LM Acte d'imagerie | Section Acte d'imagerie |
+
 * Name : FRLOGMetier[nom] en Français (ex : FRLOGPatientUsager) 
 * Nom du fichier : [nom] similaire au Name de la ressource (ex : FRLOGPatientUsager.fsh)
 * Id : fr-log-[nom] (ex : fr-log-patient-usager)
@@ -34,7 +55,14 @@ A noter que les profils ne seront pas utilisables tel quel dans les APIs et néc
 
 Risque de collision au niveau des name et des id ?
 
-## Nommage des ressources CDA (à valider)
+## Nommage des ressources CDA
+
+| Règle de nommage des ressources | Nom fichier (français) | Nom profil (français) | Id (français) | Titre (français) | Description (français) |
+|--------------------------------|-------------|------------|-----|-------|-------------|
+| **Entête (en anglais)** | FR+CDA+[Nom] | FR+CDA+[Nom] | fr-cda-+[nom] | CDA - [nom] | L'élément de l'en-tête du CDA + Description dans la stucturation minimal |
+| Exemple | FRCDAAssignedAuthor | FRCDAAssignedAuthor | fr-cda-assigned-author | CDA - assignedAuthor | L'élément de l'en-tête du CDA assignedAuthor contient les éléments permettant de décrire l'auteur. |
+| Exemple: Patient | FRCDAPatient | FRCDAPatient | fr-cda-patient | CDA -patient | |
+| **Corps (en français)** | | | | | Les profils FSH relatifs au corps n'ont pas encore été développés. |
 
 * Name : FRCDA[nom] (entête en anglais, et corps en français)
 * Nom du fichier : FRCDA[nom] similaire au Name de la ressource 
