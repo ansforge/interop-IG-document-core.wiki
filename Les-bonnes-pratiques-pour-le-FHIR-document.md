@@ -6,7 +6,7 @@
 | Règle de nommage des ressources | Nom fichier (anglais) | Nom profil (anglais) | Id (anglais) | Titre (français) | Description (français) |
 |--------------------------------|-------------|------------|-----|-------|-------------|
 | **Entête** | FR+Nom ressource FHIR+Document | FR+Nom ressource FHIR+Document | fr-[nom]-document | FR [Nom] Document | Ce profil permet + [...] |
-| Entête | FRBundleDocument | FRBundleDocument | fr-bundle-document | FR Bundle Document | Ce profil permet d'assembler les éléments de l'en-tête et du corps d'un document. |
+| Exemple Entête | FRBundleDocument | FRBundleDocument | fr-bundle-document | FR Bundle Document | Ce profil permet d'assembler les éléments de l'en-tête et du corps d'un document. |
 | Exemple Patient | FRPatientDocument | FRPatientDocument | fr-patient-document | FR Patient Document | Ce profil représente le patient concerné par le document |
 | | | | | | **Question:** Pour la partie en-tête du modèle FHIR, faut-il maintenir 'Document' dans les noms ou le supprimer ? |
 | **Corps** | FR + Nom ressource FHIR | FR + Nom ressource FHIR | fr-[nom] | Nom ressource FHIR + [Nom Profil] | Nom profil + [...] |
