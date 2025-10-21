@@ -14,7 +14,7 @@
 
 | Règle de nommage | Nom fichier (anglais) | Nom profil (anglais) | Id (anglais) | Titre (français) | Description (français) |
 |--------------------------------|-------------|------------|-----|-------|-------------|
-| **Corps** | FR + Nom ressource FHIR | FR + Nom ressource FHIR | fr-[nom] | Nom ressource FHIR + [Nom Profil] | Nom profil + [...] |
+| **Corps** | FR + Nom ressource FHIR + Document | FR + Nom ressource FHIR + Document | fr-[nom]-document | Nom ressource FHIR + [Nom Profil] + Document | Nom profil + [...] |
 | Exemple | FRMedicationAdministrationDocument | FRMedicationAdministrationDocument | fr-medication-administration-document | MedicationAdministration - FR Medication administartion | FRMedicationAdministrationDocument + [Description] |
 | Exemple : Observation | FRObservation[contexte en anglais]Document | FRObservation[contexte en anglais]Document | fr-observation-[contexte]-document | Observation - FR Observation [contexte] | FR Observation [contexte] + [Description] |
 
