@@ -24,15 +24,15 @@ Il faut maintenir le suffixe Document car on est à ce stade pas sur des profils
 
 | Règle de nommage des ressources | Nom fichier (anglais) | Nom extension (anglais) | Id (anglais) | Titre (français) | Description (français) |
 |--------------------------------|-------------|---------------|-----|-------|-------------|
-| **Extensions** | Fr+[Nom]+Extension | Fr+[Nom]+Extension | fr-[nom-en-minuscules] | Fr [Nom] Extension | Extension permettant + [Description du besoin] |
-| Exemple : Author Time | FrAuthorTimeExtension | FrAuthorTimeExtension | fr-author-time | Fr Author Time Extension | Extension permettant d'ajouter un horodatage (TS) à l'élément author d'une Composition. |
+| **Extensions** | FR+[Nom]+Extension | FR+[Nom]+Extension | FR-[nom-en-minuscules] | FR [Nom] Extension | Extension permettant + [Description du besoin] |
+| Exemple : Author Time | FRAuthorTimeExtension | FRAuthorTimeExtension | fr-author-time | FR Author Time Extension | Extension permettant d'ajouter un horodatage (TS) à l'élément author d'une Composition. |
 
 ### Règle de nommage des profils de Datatypes (En anglais)
 
 | Règle de nommage des ressources | Nom fichier (anglais) | Nom profil (anglais) | Id (anglais) | Titre (français) | Description (français) |
 |--------------------------------|-------------|------------|-----|-------|-------------|
-| **Datatypes** | Fr+[Nom Datatype]+Document | [Nom Datatype]+Document | fr-[nom-datatype]-document | [Nom Datatype] Document | Ce profil correspond au type de données + [Nom] + utilisé dans le document. |
-| Exemple : HumanName | FrHumanNameDocument | HumanNameDocument | fr-human-name-document | Human Name Document | Ce profil correspond au type de données HumanName utilisé dans le document. |
+| **Datatypes** | FR+[Nom Datatype]+Document | FR+[Nom Datatype]+Document | fr-[nom-datatype]-document | FR [Nom Datatype] Document | Ce profil correspond au type de données + [Nom] + utilisé dans le document. |
+| Exemple : HumanName | FRHumanNameDocument | FRHumanNameDocument | fr-human-name-document | FR Human Name Document | Ce profil correspond au type de données HumanName utilisé dans le document. |
 
 
 
