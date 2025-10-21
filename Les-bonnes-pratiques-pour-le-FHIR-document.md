@@ -26,7 +26,6 @@ Il faut maintenir le suffixe Document car on est à ce stade pas sur des profils
 |--------------------------------|-------------|---------------|-----|-------|-------------|
 | **Extensions** | Fr+[Nom]+Extension | Fr+[Nom]+Extension | fr-[nom-en-minuscules] | Fr [Nom] Extension | Extension permettant + [Description du besoin] |
 | Exemple : Author Time | FrAuthorTimeExtension | FrAuthorTimeExtension | fr-author-time | Fr Author Time Extension | Extension permettant d'ajouter un horodatage (TS) à l'élément author d'une Composition. |
-| Exemple : Performer Event | FrPerformerEvent | FrPerformerEvent | fr-performer-event | Fr Performer Event | Extension permettant d'ajouter un performer à l'élément event d'une Composition. |
 
 ### Règle de nommage des profils de Datatypes (En anglais)
 
