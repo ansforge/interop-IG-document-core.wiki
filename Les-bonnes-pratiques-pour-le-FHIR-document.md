@@ -25,7 +25,7 @@ Il faut maintenir le suffixe Document car on est à ce stade pas sur des profils
 | Règle de nommage des ressources | Nom fichier (anglais) | Nom extension (anglais) | Id (anglais) | Titre (français) | Description (français) |
 |--------------------------------|-------------|---------------|-----|-------|-------------|
 | **Extensions** | FR+[Nom]+Extension | FR+[Nom]+Extension | FR-[nom-en-minuscules] | FR [Nom] Extension | Extension permettant + [Description du besoin] |
-| Exemple : Author Time | FRAuthorTimeExtension | FRAuthorTimeExtension | fr-author-time | FR Author Time Extension | Extension permettant d'ajouter un horodatage (TS) à l'élément author d'une Composition. |
+| Exemple : Author Time | FRAuthorTimeExtension | FRAuthorTimeExtension | fr-author-time-extension | FR Author Time Extension | Extension permettant d'ajouter un horodatage (TS) à l'élément author d'une Composition. |
 
 ### Règle de nommage des profils de Datatypes (En anglais)
 
