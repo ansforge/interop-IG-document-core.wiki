@@ -8,10 +8,15 @@
 | **Entête** | FR+Nom ressource FHIR+Document | FR+Nom ressource FHIR+Document | fr-[nom]-document | FR [Nom] Document | Ce profil permet + [...] |
 | Exemple Entête | FRBundleDocument | FRBundleDocument | fr-bundle-document | FR Bundle Document | Ce profil permet d'assembler les éléments de l'en-tête et du corps d'un document. |
 | Exemple Patient | FRPatientDocument | FRPatientDocument | fr-patient-document | FR Patient Document | Ce profil représente le patient concerné par le document |
-| | | | | | **Question:** Pour la partie en-tête du modèle FHIR, faut-il maintenir 'Document' dans les noms ou le supprimer ? |
+
+
+| Règle de nommage des ressources | Nom fichier (anglais) | Nom profil (anglais) | Id (anglais) | Titre (français) | Description (français) |
+|--------------------------------|-------------|------------|-----|-------|-------------|
 | **Corps** | FR + Nom ressource FHIR | FR + Nom ressource FHIR | fr-[nom] | Nom ressource FHIR + [Nom Profil] | Nom profil + [...] |
-| Exemple | FRMedicationAdministration | FRMedicationAdministration | fr-medication-administration | MedicationAdministration - FR Medication administartion | FRMedicationAdministrationDocument + [Description] |
-| Exemple : Observation | FRObservation[contexte en anglais] | FRObservation[contexte en anglais] | fr-observation-[contexte] | Observation - FR Observation [contexte] | FR Observation [contexte] + [Description] |
+| Exemple | FRMedicationAdministrationDocument | FRMedicationAdministrationDocument | fr-medication-administration-document | MedicationAdministration - FR Medication administartion | FRMedicationAdministrationDocument + [Description] |
+| Exemple : Observation | FRObservation[contexte en anglais]Document | FRObservation[contexte en anglais]Document | fr-observation-[contexte]-document | Observation - FR Observation [contexte] | FR Observation [contexte] + [Description] |
+
+Il faut maintenir le suffixe Document car on est à ce stade pas sur des profils génériques mais sur des profils spécifiques document.
 
 
 
