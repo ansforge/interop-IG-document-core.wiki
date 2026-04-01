@@ -58,23 +58,26 @@ A noter que les profils ne seront pas utilisables tel quel dans les APIs et néc
 * Description obligatoire
 
 
-## Nommage des ressources métier (à valider)
+## Nommage des ressources métier
 
 
-| Règle de nommage des ressources | Nom fichier (français) | Nom profil (français) | Id (français) | Titre (français) | Description (français) |
+| Règle de nommage des ressources | Nom fichier (anglais) | Nom profil (anglais) | Id (anglais) | Titre (anglais) | Description (français) |
 |--------------------------------|-------------|------------|-----|-------|-------------|
-| **Entête** | FR+LM+[Nom] | FR+LM+[Nom] | fr-lm-+[nom] | Modèle logique - + [Nom profil] | Description dans la stucturation minimal |
-| Exemple Patient | FRLMPatientUsager | FRLMPatientUsager | fr-lm-patient-usager | Modèle logique - FR LM Patient Usager | Patient/Usager concerné par le document. |
-| **Corps** | FR+LM+[Nom] | FR+LM+[Nom] | fr-lm-+[nom] | Modèle métier - + [Nom profil] | Section + [Nom] |
-| Exemple | FRLMActeImagerie | FRLMActeImagerie | fr-lm-acte-imagerie | Modèle métier - FR LM Acte d'imagerie | Section Acte d'imagerie |
+| **Entête** | FRLM+[Nom].fsh | FRLM+[Nom] | fr-lm-+[nom] | FR LM + [Nom profil] | Description dans la stucturation minimal |
+| Exemple Patient | FRLMPatient.fsh | FRLMPatient | fr-lm-patient | Patient | Patient/Usager concerné par le document. |
+| **Corps** | FR+LM+[Nom].fsh | FRLM+[Nom] | fr-lm-+[nom] | FR LM + [Nom profil] | Section + [Nom] |
+| Exemple | FRLMProcedure.fsh | FRLMProcedure | fr-lm-procedure | FR LM Procedure | Section Acte |
 
-* Name : FRLOGMetier[nom] en Français (ex : FRLOGPatientUsager) 
-* Nom du fichier : [nom] similaire au Name de la ressource (ex : FRLOGPatientUsager.fsh)
-* Id : fr-log-[nom] (ex : fr-log-patient-usager)
-* Title : "Modèle métier - [nom]" (ex. CDA - Patient Usager)
-* Description obligatoire
+* Nom du fichier : FRLM[nom] similaire au Name de la ressource (ex : FRLMImmunisation.fsh)
+* Name : FRLM[nom] en anglais (ex : FRLMImmunisation) 
+* Id : fr-lm-[nom] (ex : fr-lm-immunisation)
+* Title : "FR LM [nom]" (ex : FR LM Immunisation)
+* Description obligatoire en français
 
-Risque de collision au niveau des name et des id ?
+Nom de l'attribut en anglais, donnée technique, pour utiliser les noms européens xt-ehr afin d'approcher au mieux les modèles.
+La description doit être traduite en français.
+
+Une légère déviation par rapport aux recommandations indiquées [ici](https://interop.esante.gouv.fr/ig/documentation/mod_bonnes_pratiques.html) est reconnue et validée le 1er avril 2026.
 
 ## Nommage des ressources CDA
 
