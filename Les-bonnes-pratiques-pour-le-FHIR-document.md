@@ -68,17 +68,17 @@ A noter que les profils ne seront pas utilisables tel quel dans les APIs et néc
 | **Corps** | FR+LM+[Nom].fsh | FRLM+[Nom] | FRLM+[Nom] | FR LM + [Nom profil] | Section + [Nom] |
 | Exemple | FRLMProcedure.fsh | FRLMProcedure | FRLMProcedure | FR LM Procedure | Section Acte |
 
-* Nom du fichier : FRLM[nom] similaire au Name de la ressource (ex : FRLMImmunisation.fsh)
-* Name : FRLM[nom] en anglais (ex : FRLMImmunisation) 
-* Id : FRLM[nom], identique au Name, **sans tiret** (ex : FRLMImmunisation)
-* Title : "FR LM [nom]" (ex : FR LM Immunisation)
+* Nom du fichier : FRLM[nom] similaire au Name de la ressource (ex : FRLMImmunization.fsh)
+* Name : FRLM[nom] en anglais (ex : FRLMImmunization) 
+* Id : FRLM[nom], identique au Name, **sans tiret** (ex : FRLMImmunization)
+* Title : "FR LM [nom]" (ex : FR LM Immunization)
 * Description obligatoire en français
 
 Nom de l'attribut en anglais, donnée technique, pour utiliser les noms européens xt-ehr afin d'approcher au mieux les modèles.
 La description doit être traduite en français.
 
 <div markdown="1" class="bg-gray">
-Contrairement aux Profiles et Extensions ci-dessus (`fr-cda-[nom]`, etc.), l'`id` d'un modèle logique ne doit **pas** être en kebab-case. Pour un `Logical:`, SUSHI dérive le `StructureDefinition.type` à partir de cet `id`, et cette valeur devient directement le `path` de l'élément racine du modèle logique — alors que pour un Profile/Extension, le `type` est hérité du parent et n'est jamais affecté par l'`id`. Or l'invariant `eld-20` de `ElementDefinition` impose que `path` reste alphanumérique simple (pas de tiret). Un `id` avec des tirets (ex. `fr-lm-immunisation`) viole donc systématiquement cet invariant sur l'élément racine. D'où la nécessité d'un `id` sans tiret, identique au `name` (ex. `FRLMImmunisation`). Voir [ansforge/IG-documentation#85](https://github.com/ansforge/IG-documentation/pull/85).
+Contrairement aux Profiles et Extensions ci-dessus (`fr-cda-[nom]`, etc.), l'`id` d'un modèle logique ne doit **pas** être en kebab-case. Pour un `Logical:`, SUSHI dérive le `StructureDefinition.type` à partir de cet `id`, et cette valeur devient directement le `path` de l'élément racine du modèle logique — alors que pour un Profile/Extension, le `type` est hérité du parent et n'est jamais affecté par l'`id`. Or l'invariant `eld-20` de `ElementDefinition` impose que `path` reste alphanumérique simple (pas de tiret). Un `id` avec des tirets (ex. `fr-lm-immunization`) viole donc systématiquement cet invariant sur l'élément racine. D'où la nécessité d'un `id` sans tiret, identique au `name` (ex. `FRLMImmunization`). Voir [ansforge/IG-documentation#85](https://github.com/ansforge/IG-documentation/pull/85).
 </div>
 
 Une légère déviation par rapport aux recommandations indiquées [ici](https://interop.esante.gouv.fr/ig/documentation/mod_bonnes_pratiques.html) est reconnue et validée le 1er avril 2026.
